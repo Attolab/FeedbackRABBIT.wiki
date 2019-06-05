@@ -35,7 +35,7 @@ This tab corresponds to an analysis code retrieving the desired error signal fro
 
 * Click "Load RABBIT scan" and select any of the .txt files of your RABBIT scan. You should now see your scan in a 2D color-levels representation.
 
-* Click on this graph to select two sidebands in phase quadrature. Each click generates a vertical line corresponding to the edge of a sideband. You can select the sidebands in the order you want, the program will rearrange the edges positions. If you're not happy with your sidebands, click again and redo the selecting procedure. At the end, what you see on the screen is a representation of the retreived sidebands, from left to right. The signal will be averaged by integrating over the width of each sideband.
+* Click on this graph to select two sidebands in phase quadrature. Each click generates a vertical line corresponding to the edge of a sideband. You can select the sidebands in the order you want, the program will rearrange the edges positions. You have to select two sidebands, they will appear in red, and one band in the background part of the spectrum, in black. If you're not happy with your sidebands, click again and redo the selecting procedure. At the end, what you see on the screen is a representation of the retreived sidebands, from left to right. The signal will be averaged by integrating over the width of each sideband.
 
 * Click "Plot sidebands" to see your two averaged sidebands. A cosine fit is automatically performed. The parameters of the fit should be displayed in the rectangular boxes below the sidebands graph. The phase difference between the two sidebands should be as close as possible to pi/2, which corresponds to phase quadrature.
 
