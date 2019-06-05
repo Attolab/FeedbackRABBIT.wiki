@@ -39,4 +39,4 @@ This tab corresponds to an analysis code retrieving the desired error signal fro
 
 * Click "Plot sidebands" to see your two averaged sidebands. A cosine fit is automatically performed. The parameters of the fit should be displayed in the rectangular boxes below the sidebands graph. The phase difference between the two sidebands should be as close as possible to pi/2, which corresponds to phase quadrature.
 
-* Click "Plot error signal" to see the error signal. This signal should be as linear as possible.
+* Click "Plot error signal" to see the error signal. It should be as linear as possible.
