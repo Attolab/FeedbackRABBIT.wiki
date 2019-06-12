@@ -46,4 +46,4 @@ This tab corresponds to an analysis code retrieving the desired error signal fro
 
 ## Feedback tab
 
-This tab allows you to perform active stabilization of the interferometer. The main window displays another view of the ToF signal. The two smaller screens display in live the position of the translation stage and the error over the past 50 seconds. They will be useful to check that the feedback is correct.
+This tab allows you to perform active stabilization of the interferometer. The main window displays another view of the ToF signal. The two smaller screens display in live the position of the translation stage and the error over the past 50 seconds. They will be useful to check that the feedback is indeed correct.
