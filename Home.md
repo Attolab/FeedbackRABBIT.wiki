@@ -6,6 +6,8 @@ When you run the program, this is what you should see:
 
 ???Image???
 
+[[lapin.png]]
+
 The interface is made of three independant tabs. The user will interact with each tab, one after the other, in order to perform the active stabilization.
 
 ## Live tab
